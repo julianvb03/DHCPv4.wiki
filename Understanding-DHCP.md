@@ -12,8 +12,8 @@
 - In some cases, other devices in the network may also update their ARP Cache when receiving the ARP Reply.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image.png" alt="Imagen 1" width="300"/>
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image2.png" alt="Imagen 2" width="300"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image.png" alt="Imagen 1" width="400"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image2.png" alt="Imagen 2" width="400"/>
 </div>
 
 ## Remote case
