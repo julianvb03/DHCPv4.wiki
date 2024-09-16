@@ -25,8 +25,8 @@
 - The ARP message repeats the source and destination MAC information (even though it’s already in the Ethernet frame) because the layered model mandates that each layer must be self-sufficient.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image3.png" alt="Imagen 3" width="550"/>
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image4.png" alt="Imagen 4" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image3.png" alt="Imagen 3" width="400"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image4.png" alt="Imagen 4" width="400"/>
 </div>
 
 ## ARP Cache table
@@ -36,7 +36,7 @@
 - It's important to note that the size of the ARP table may be limited by the operating system configuration, which could cause issues in networks with many devices.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image5.png" alt="Imagen 5" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image5.png" alt="Imagen 5" width="400"/>
   <p><em>It should be /24 in this example, this is a small error.</em></p>
 </div>
 
@@ -58,7 +58,7 @@
     - It is not routable, confining it to a local network (just like ARP).
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image6.png" alt="Imagen 6" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image6.png" alt="Imagen 6" width="400"/>
 </div>
 
 
@@ -75,7 +75,7 @@
 - The server responds via broadcast since the client has no ARP entry for identification.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image7.png" alt="Imagen 7" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image7.png" alt="Imagen 7" width="400"/>
 </div>
 
 
@@ -84,7 +84,7 @@
 - If allowed by the kernel, BOOTP can modify the ARP Cache by adding the client’s MAC and IP, allowing a BOOTP Reply to be sent via unicast.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image8.png" alt="Imagen 8" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image8.png" alt="Imagen 8" width="400"/>
 </div>
 
 
@@ -93,10 +93,10 @@
 - The LAN sends the BOOTP Request as broadcast. The agent (router) forwards the request as unicast to the remote server and receives the unicast reply. Depending on the agent, the reply can be sent via broadcast or unicast.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image9.png" alt="Imagen 9" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image9.png" alt="Imagen 9" width="400"/>
 </div>
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image10.png" alt="Imagen 10" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image10.png" alt="Imagen 10" width="400"/>
   <p><em>Image where it doesn't make sense that the DHCP request indicates the origin already has an IP (it could be a request to keep the same IP).</em></p>
 </div>
 
@@ -110,8 +110,8 @@
 - It is common to leave a subset of IP ranges reserved for manual configurations.
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image11.png" alt="Imagen 11" width="550"/>
-  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image12.png" alt="Imagen 12" width="550"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image11.png" alt="Imagen 11" width="400"/>
+  <img src="https://github.com/julianvb03/DHCPv4/blob/main/resources/image12.png" alt="Imagen 12" width="400"/>
 </div>
 
 ## Security considerations
