@@ -27,7 +27,7 @@
 - [ ] **DHCP Communication Initialization:**
   - Create a function that initializes the client and configures the UDP socket to send broadcast messages on port 68.
   - Implement a structure to store the network configuration (IP, subnet mask, gateway, etc.).
-  - [ ] **DHCP Message Implementation:**
+- [ ] **DHCP Message Implementation:**
   - Implement the construction of the **DHCPDISCOVER** message.
   - Handle receiving **DHCPOFFER** from the server and parse the network offer.
   - Implement the **DHCPREQUEST** response to request the offered IP lease.
