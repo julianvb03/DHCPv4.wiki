@@ -14,6 +14,12 @@
     - Research how concurrent applications are built in C **(see PTHREADS)** and how they can be combined with socket programming.
     - Learn how to parse a message sent over a socket using structs in C.
     - Learn what each of the parameters that a DHCP server sends to the client does.
+
+- [ ] **CMake, Compilation, and External Libraries:**
+    - Familiarize yourself with **CMake** to configure and manage the build process of the DHCP client and server project.
+    - Learn how to compile the project with external libraries (e.g., for networking or concurrency), and manage dependencies in CMake.
+    - Understand how to link external libraries and include headers for proper integration in the project.
+
 ---
 
 ## DHCP Client
